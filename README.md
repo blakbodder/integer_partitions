@@ -1,4 +1,4 @@
-# retricted integer partitions
+# restricted integer partitions
 
 some python programs to enumerate or generate partitions
 of n, subject to number of parts<=k and size of parts<=m.
